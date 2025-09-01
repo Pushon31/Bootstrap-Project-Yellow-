@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yellowclothing</title>
+    <link rel="icon" href="images.png">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <style>
+        /* Custom thumbnail styling */
+        .thumbnail-container {
+            display: flex;
+            justify-content: center;
+            gap: 0.5rem;
+            margin-top: 1rem;
+        }
+        .thumbnail-img {
+            width: 60px;
+            height: 60px;
+            object-fit: cover;
+            cursor: pointer;
+            border: 2px solid transparent;
+            transition: border-color 0.2s;
+        }
+        .thumbnail-img.active {
+            border-color: #0d6efd;
+        }
+        
+    
+    </style>
+</head>
+
+<body>
+  <!-- <h1>First Navbar</h1> -->
+    
+ <nav class="navbar navbar-expand-lg navbar-light bg-da  ">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="YellowProject (2).html"><img class="img-fluid" height="220px" width="220px"  src="https://www.yellowclothing.net/cdn/shop/files/yellow-logo-transparent_8012a156-fc50-42b6-9a8f-2e4888e8dcdf.jpg?v=1710315756&width=300" 
+       alt=""></a>
+    
+    <div class="d-flex ms-auto " id="navbarSupportedContent">
+      <form class="d-flex">
+        <input class="form-control " type="search" placeholder="Search" aria-label="Search">
+        <button class="btn btn-outline-success" type="submit">Search</button>
+      </form>
+     
+    </div>
+  
+</nav>
+<!-- <h1>Second Nav only Form</h1> -->
+<nav class="navbar navbar-expand-lg navbar-light bg-white ">
+  <div class="container-fluid">
+   
+    
+    <div class="d-flex ms-auto " id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active text-dark" aria-current="page" href="#"> <i class="bi bi-bag"></i> Shopping Cart</a>
+        </li>
+        <li class="nav-item ">
+          <a class="nav-link text-dark " role="button" > <i class="bi bi-heart"></i>My wish list</a>
+         
+        </li>
+        <li class="nav-item ">
+          <a class="nav-link text-dark" href="#" data-bs-target="#mySidebar" data-bs-toggle="offcanvas"  >
+            Sign In
+          </a>
+          <div class="offcanvas offcanvas-start" id="mySidebar">
+            <div class="offcanvas-header">
+               <div class="offcanvas-title">
+                 <h2><b>Login</b></h2>
+                 <button type="button" class="btn btn-close text-reset" data-bs-dismiss="offcanvas"></button>
+               </div> 
+            </div>
+            <div class="offcanvas-body">
+                <form action="#">
+                    <label for="email">Email Address <span class="text-danger">*</span></label>
+                    <input class="form-control" type="email" placeholder="Email Address"> <br>
+                    <label for="pass">Password <span class="text-danger">*</span></label>
+                    <input class="form-control mt-1" type="password" placeholder="Password"> <br>
+                    <button type="submit" class="btn btn-dark form-control">LOG IN</button> <br>
+                    <a class="text-center  " href="#"><p>Forgot your password?</p></a><br>
+                    <button class="btn btn-white form-control border ">CREATE A ACCOUNT</button>
+    
+                </form>
+    
+            </div>
+    
+    
+        </div>
+          
+        </li>
+        <li class="nav-item">
+          <a class="nav-link text-dark " href="Ypro3.html"  >Create an Account</a>
+        </li>
+      </ul>
+     
+    </div>
+  </div>
+</nav>
+<!-- <h1>3rd Nav</h1> -->
+<nav class="navbar navbar-expand-lg navbar-light bg-dark  ">
+  <div class="container-fluid">
+   
+    
+    <div class="navbar-nav mx-auto  " id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active text-light" aria-current="page" href="Ypro1stpg.html">SPRING-SUMMER '25 </a>
+        </li>
+        <li class="nav-item ">
+          <a class="nav-link text-light " aria-current="page" href="Ypro2ndpg.html">NEW IN</a>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle text-light " role="button" data-bs-toggle="dropdown">MEN</a>
+          <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#">Western Wear</a></li>
+              <li><a class="dropdown-item" href="#">Casual Shirts</a></li>
+              <li><a class="dropdown-item" href="#">Templeton Formal Shirts</a></li>
+              <li><a class="dropdown-item" href="#">Polo Shirts</a></li>
+              <li><a class="dropdown-item" href="#">T-Shirts</a></li>
+              <li><a class="dropdown-item" href="#">Chinos and Fashion Trousers</a></li>
+              <li><a class="dropdown-item" href="#">Jeans</a></li>
+              <li><a class="dropdown-item" href="#">Shorts</a></li>
+              <li><a class="dropdown-item" href="#">Ethnic Wear</a></li>
+              <li><a class="dropdown-item" href="#">Panjabi</a></li>
+             
+          </ul>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle text-light " role="button" data-bs-toggle="dropdown">WOMEN</a>
+          <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#">Western Wear</a></li>
+              <li><a class="dropdown-item" href="#">Ethnic Wear</a></li>
+              <li><a class="dropdown-item" href="#">Western Wear
+                Fashion Tops and Casual Shirts</a></li>
+              <li><a class="dropdown-item" href="#">Long Dresses</a></li>
+              <li><a class="dropdown-item" href="#">T-Shirts</a></li>
+              <li><a class="dropdown-item" href="#">Bling Collection</a></li>
+              <li><a class="dropdown-item" href="#">Jeans</a></li>
+              <li><a class="dropdown-item" href="#">Pantts</a></li>
+              <li><a class="dropdown-item" href="#">Tang Tops</a></li>
+              <li><a class="dropdown-item" href="#">Accessories</a></li>
+             
+          </ul>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle text-light " role="button" data-bs-toggle="dropdown">KIDS</a>
+          <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#">Junior Girls Ethnic
+               </a></li>
+              <li><a class="dropdown-item" href="#"> Junior Girls Lawn
+               </a></li>
+              <li><a class="dropdown-item" href="#"> Junior Girls Top
+                </a></li>
+              <li><a class="dropdown-item" href="#">Junior Girls Bottom</a></li>
+              <li><a class="dropdown-item" href="#">Boys Panjabi
+                </a></li>
+              <li><a class="dropdown-item" href="#">Boys Kabli
+                </a></li>
+              <li><a class="dropdown-item" href="#">Boys Casual Shirts
+                </a></li>
+              <li><a class="dropdown-item" href="#">Boys Polos</a></li>
+              <li><a class="dropdown-item" href="#">Girls Ethnic Tops
+               </a></li>
+              <li><a class="dropdown-item" href="#"> Girl's Lawn</a></li>
+             
+          </ul>
+        </li>
+        <li class="nav-item ">
+          <a class="nav-link text-light" href="#"   >
+            MINI-ME
+          </a>
+          
+        </li>
+       
+      </ul>
+     
+    </div>
+  </div>
+</nav>
+
+<div class="mt-3 container"><nav style="--bs-breadcrumb-divider: url(&#34;data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='8' height='8'%3E%3Cpath d='M2.5 0L1 1.5 3.5 4 1 6.5 2.5 8l4-4-4-4z' fill='currentColor'/%3E%3C/svg%3E&#34;);" aria-label="breadcrumb">
+    <ol class="breadcrumb">
+      <li class="breadcrumb-item"><a href="YellowProject.html">Home</a></li>
+      <li class="breadcrumb-item active" aria-current="page">Boys Panjabi (8-15 Years)
+    </li>
+    </ol>
+  </nav></div>
+ <div class="row">
+    <div class="col-lg-2 "  ></div>
+    <div class="col-lg-4" >
+        <div class=" py-4">
+            <!-- Main Carousel -->
+            <div id="productGallery" class="carousel slide" data-bs-interval="false">
+                <div class="carousel-inner ">
+                    <div style="height: 80%;" class="carousel-item active ">
+                        <img  src="https://www.yellowclothing.net/cdn/shop/files/DSC3284_f6bc05b3-c870-4d53-b922-f6b5d8b1b7f0.jpg?v=1744085471" class="d-block w-100 " alt="Product Image 1">
+                    </div>
+                    <div class="carousel-item ">
+                        <img src="https://www.yellowclothing.net/cdn/shop/files/DSC3279_7632766f-c830-4035-8297-e8687049ea69.jpg?v=1744085471" class="d-block w-100" alt="Product Image 2">
+                    </div>
+                    <div class="carousel-item ">
+                        <img src="https://www.yellowclothing.net/cdn/shop/files/DSC3285_eb6c1e2f-a7ab-416e-bdc8-1c3f85ebfcb2.jpg?v=1744085471" class="d-block w-100" alt="Product Image 3">
+                    </div>
+                    <div class="carousel-item ">
+                        <img src="https://www.yellowclothing.net/cdn/shop/files/DSC3289_02f33497-c280-4bd5-bd44-024cf47328ad.jpg?v=1744085471" class="d-block w-100" alt="Product Image 4">
+                    </div>
+                    <div class="carousel-item ">
+                        <img src="https://www.yellowclothing.net/cdn/shop/files/DSC3291_0add1f2a-6d57-4f41-b74b-de9793fcf1e3.jpg?v=1744085471" class="d-block w-100" alt="Product Image 5">
+                    </div>
+                </div>
+            </div>
+        
+            <!-- Thumbnail Navigation -->
+            <div class="thumbnail-container">
+                <img src="https://www.yellowclothing.net/cdn/shop/files/DSC3284_f6bc05b3-c870-4d53-b922-f6b5d8b1b7f0.jpg?v=1744085471" 
+                     class="thumbnail-img active" 
+                     data-bs-target="#productGallery" 
+                     data-bs-slide-to="0"
+                     aria-current="true">
+                     
+                <img src="https://www.yellowclothing.net/cdn/shop/files/DSC3279_7632766f-c830-4035-8297-e8687049ea69.jpg?v=1744085471" 
+                     class="thumbnail-img" 
+                     data-bs-target="#productGallery" 
+                     data-bs-slide-to="1">
+                     
+                <img src="https://www.yellowclothing.net/cdn/shop/files/DSC3285_eb6c1e2f-a7ab-416e-bdc8-1c3f85ebfcb2.jpg?v=1744085471" 
+                     class="thumbnail-img" 
+                     data-bs-target="#productGallery" 
+                     data-bs-slide-to="2">
+                     
+                <img src="https://www.yellowclothing.net/cdn/shop/files/DSC3289_02f33497-c280-4bd5-bd44-024cf47328ad.jpg?v=1744085471" 
+                     class="thumbnail-img" 
+                     data-bs-target="#productGallery" 
+                     data-bs-slide-to="3">
+                     
+                <img src="https://www.yellowclothing.net/cdn/shop/files/DSC3291_0add1f2a-6d57-4f41-b74b-de9793fcf1e3.jpg?v=1744085471" 
+                     class="thumbnail-img" 
+                     data-bs-target="#productGallery" 
+                     data-bs-slide-to="4">
+            </div>
+        </div>
+    </div>
+    <div class="col-lg-4">
+      <div class="mt-4 d-flex align-self-lg-start"><h3>Boys Panjabi (8-15 Years)</h3> <a href="#" class="ms-auto mt-2"> <i class="bi bi-share"></i></a><a href="#" class="mt-2">  share</a> </div>
+      <div>
+        <p class="mt-0 text-secondary"> SKU: YBPBK816B EIDF25</p>
+        <p class="mt-0 text-secondary">Product Type: Kids Wear</p>
+        <p> <b>
+          Tk 1,995.00</b></p>
+          <p>Color - Dark Tan</p>
+          <img style="height:5%; width: 20%;" src="https://www.yellowclothing.net/cdn/shop/files/DSC3284_f6bc05b3-c870-4d53-b922-f6b5d8b1b7f0.jpg?v=1744085471" alt="">
+          <p class="mt-2">Size</p>
+          <div class="row">
+            <span class="col-lg-2"><a class="text-dark text-decoration-none" href="#">8/9</a></span>
+          <span  class="col-lg-2"><a class="text-dark text-decoration-none" href="#">10/11</a></span>
+          <span  class="col-lg-2"><a class="text-dark text-decoration-none" href="#">12/13</a></span>
+          <span  class="col-lg-2"><a class="text-dark text-decoration-none" href="#">13/14</a></span>
+
+          </div>
+          <div class="mt-lg-3">
+          <a class="text-dark text-decoration-none "  href="#"> <i  class="bi bi-truck"></i> <span>Free Shipping</span> <i class="bi bi-question-circle-fill"></i> <p class="text-secondary">Learn more.</p> </a> </div>
+
+          <div>
+            <button style="width: 60%;" class="btn btn-dark  ">ADD TO CART </button> <span><i class="bi bi-suit-heart"></i></span>
+            <button style="width: 70%;" class="mt-2 btn btn-light border 1px  ">BUY IT NOW</button>
+          </div>
+
+
+
+      </div>
+
+    </div>
+
+
+ </div>
+ <h4 class="text-center mt-3">RELATED PRODUCTS</h4>
+ 
+<div class="container">
+  <div class="row">
+    <div class="col-lg-3">
+      <div class="card">
+        <div class="card-body text-center">
+          <a href="#"><img style="height: 100%; width: 100%;" src="https://cdn.shopify.com/s/files/1/0305/5789/6843/files/DSC3279_7632766f-c830-4035-8297-e8687049ea69_540x.jpg?v=1744085471" alt="redpunjabi"></a>
+          <button style="width: 100%;" class="btn btn-dark ">Add to cart</button>
+          <h5 class="card-title">Boys Panjabi (8-15 Years)</h5>
+          <p class="card-text">Tk 1,995.00</p>
+
+
+        </div>
+       
+      </div>
+
+    </div>
+    <div class="col-lg-3">
+      <div class="card">
+        <div class="card-body text-center">
+          <a href="#"><img style="height: 100%; width: 100%;" src="https://cdn.shopify.com/s/files/1/0305/5789/6843/files/DSC3367_1f5a700c-f7bd-435d-8d67-9501ebdb276a_540x.jpg?v=1744173195" alt="redpunjabi"></a>
+          <button style="width: 100%;" class="btn btn-dark ">Add to cart</button>
+          <h5 class="card-title">Girls Ethnic Top (2-4 Years)</h5>
+          <p class="card-text">Tk 1,495.00</p>
+
+
+        </div>
+       
+
+      </div>
+
+    </div>
+    <div class="col-lg-3">
+      <div class="card">
+        <div class="card-body text-center">
+          <a href="#"><img style="height: 100%; width: 100%;" src="https://cdn.shopify.com/s/files/1/0305/5789/6843/files/DSC3367_6c702b78-4775-4cd3-9655-57281809ebfd_540x.jpg?v=1744173251" alt="redpunjabi"></a>
+          <button style="width: 100%;" class="btn btn-dark ">Add to cart</button>
+          <h5 class="card-title">Girls Ethnic Top (6-8 Years)</h5>
+          <p class="card-text">Tk 1,595.00</p>
+
+
+        </div>
+       
+      </div>
+
+    </div>
+    <div class="col-lg-3">
+      <div class="card">
+        <div class="card-body text-center">
+          <a href="#"><img style="height: 100%; width: 100%;" src="https://cdn.shopify.com/s/files/1/0305/5789/6843/files/DSC4130_ae1a0aa0-501b-4ccf-826f-573011f75f93_540x.jpg?v=1743503449" alt="redpunjabi"></a>
+          <button style="width: 100%;" class="btn btn-dark ">Add to cart</button>
+          <h5 class="card-title">Slim Fit Semi-Formal Panjabi</h5>
+          <p class="card-text">Tk 3,295.00</p>
+
+
+        </div>
+        
+        
+      </div>
+
+    </div>
+  
+  </div>
+  <hr>
+</div>
+
+<h4 class="text-center mt-3">Recently Viewed Products</h4>
+
+<div class="container">
+  <div class="row">
+    <div class="col-lg-3">
+      <div class="card">
+        <div class="card-body text-center">
+          <a href="#"><img style="height: 100%; width: 100%;" src="https://cdn.shopify.com/s/files/1/0305/5789/6843/files/DSC3279_7632766f-c830-4035-8297-e8687049ea69_540x.jpg?v=1744085471" alt="redpunjabi"></a>
+          <button style="width: 100%;" class="btn btn-dark ">Add to cart</button>
+          <h5 class="card-title">Boys Panjabi (8-15 Years)</h5>
+          <p class="card-text">Tk 1,995.00</p>
+
+
+        </div>
+       
+      </div>
+
+    </div>
+
+
+    <footer class="bg-dark text-white ">
+
+      <div class=" bg-dark text-white">
+      <div class="row">
+        <div class="col-lg-2">
+          <h4 class="mt-2 ms-4">INFORMATION</h4>
+          <p style="cursor: pointer;"  class="ms-5"><a href="#"></a>About YELLOW</p>
+          <p style="cursor: pointer;"  class="ms-5"><a href="#"></a>Store Locator</p>
+          <p style="cursor: pointer;"  class="ms-5"><a href="#"></a>Contact Us</p>
+    
+        </div>
+        <div class="col-lg-2">
+          <h4 class="mt-2 ms-3">POLICIES</h4>
+          <p style="cursor: pointer;" class="ms-3"><a href="#"></a>Delivery Policy</p>
+          <p style="cursor: pointer;"  class="ms-3"><a href="#"></a>Exchange Policy</p>
+          <p style="cursor: pointer;"  class="ms-3"><a href="#"></a>Privacy Policy</p>
+    
+        </div>
+        <div class="col-lg-3">
+          <h4 class="mt-2 ms-2">Customer Service</h4>
+          <p style="cursor: pointer;" class="ms-3"><a href="#"></a>+8801958227060</p>
+          <p style="cursor: pointer;"  class="ms-3"><a href="#"></a>SUNDAY-THURSDAY (10:30 AM-5:00 PM)</p>
+          <p style="cursor: pointer;"  class="ms-3"><a href="#"></a>customerservice@yellowclothing.net
+          </p>
+    
+        </div>
+        <div class="col-lg-5 d-flex justify-content-center align-items-center">
+          <div class="d-flex justify-content-center align-items-center gap-3">
+          <span> <i class="bi bi-facebook fs-2"></i></span>
+          <span><i class="bi bi-instagram fs-2"></i></span>
+          <span><i class="bi bi-youtube fs-2"></i></span>
+        </div>
+    
+        </div>
+       
+    
+      </div>
+      
+    
+      </div>
+     
+     
+        <hr>
+        <div class="d-flex justify-content-center">
+         <p><i class="bi bi-c-circle"></i>  2024 YELLOW | All Rights Reserved.</p> 
+    
+        </div>
+        
+    
+    
+      </footer>
+    
+    
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+</body>
+
+</html>
